@@ -3,85 +3,330 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lockin: App Blocker – Privacy Policy</title>
+<title>FocusLock: App Blocker – Privacy Policy</title>
+
 <style>
-:root { --bg:#fff; --text:#0f172a; --sub:#5b6b86; --primary:#2563eb; --code:#eff6ff; color-scheme: light dark; }
-@media (prefers-color-scheme: dark) { :root { --bg:#0b1220; --text:#e5e9f2; --sub:#9aa8c2; --primary:#6ea0ff; --code:#16233d; } }
-body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
-h1 { font-size:1.9rem; line-height:1.25; } h2 { font-size:1.25rem; margin-top:2rem; } h3 { font-size:1.05rem; margin-top:1.4rem; color:var(--primary); }
-p, li { color:var(--text); } p { margin:.7rem 0; } li { margin:.3rem 0; }
-code { background:var(--code); padding:1px 6px; border-radius:6px; font-size:.9em; }
-.top { display:flex; align-items:center; justify-content:space-between; max-width:760px; margin:0 auto; padding:18px 20px 0; }
-.top a { display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; color:var(--text); }
-.top a.back { font-weight:600; font-size:.95rem; color:var(--primary); }
+:root {
+  --bg: #fff;
+  --text: #0f172a;
+  --sub: #5b6b86;
+  --primary: #2563eb;
+  --code: #eff6ff;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1220;
+    --text: #e5e9f2;
+    --sub: #9aa8c2;
+    --primary: #6ea0ff;
+    --code: #16233d;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.05rem;
+  margin-top: 1.4rem;
+  color: var(--primary);
+}
+
+p,
+li {
+  color: var(--text);
+}
+
+p {
+  margin: .7rem 0;
+}
+
+li {
+  margin: .3rem 0;
+}
+
+code {
+  background: var(--code);
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: .9em;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 18px 20px 0;
+}
+
+.top a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.top a.back {
+  font-weight: 600;
+  font-size: .95rem;
+  color: var(--primary);
+}
 </style>
 </head>
+
 <body>
-<div class="top"><a href="./"><svg viewBox="0 0 456 456" width="30" height="30" aria-hidden="true"><rect width="456" height="456" rx="104" fill="#2563eb"/><g transform="translate(228 232) scale(.78) translate(-228 -228)"><path d="M228 96l96 36v68c0 62-41 112-96 136-55-24-96-74-96-136v-68z" fill="#fff"/><path d="M190 214l28 28 52-56" fill="none" stroke="#2563eb" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Lockin</a><a class="back" href="./">← Back to home</a></div>
+
+<div class="top">
+  <a href="./">
+    <svg viewBox="0 0 456 456" width="30" height="30" aria-hidden="true">
+      <rect width="456" height="456" rx="104" fill="#2563eb"/>
+      <g transform="translate(228 232) scale(.78) translate(-228 -228)">
+        <path d="M228 96l96 36v68c0 62-41 112-96 136-55-24-96-74-96-136v-68z" fill="#fff"/>
+        <path d="M190 214l28 28 52-56"
+              fill="none"
+              stroke="#2563eb"
+              stroke-width="22"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
+      </g>
+    </svg>
+    FocusLock
+  </a>
+
+  <a class="back" href="./">← Back to home</a>
+</div>
+
 <main>
-<h1>Lockin: App Blocker – Privacy Policy</h1>
-<p><strong>Package name:</strong> com.pklab.lockin</p>
+
+<h1>FocusLock: App Blocker – Privacy Policy</h1>
+
+<p><strong>Package name:</strong> com.pklabs.focuslock</p>
 <p><strong>Effective date:</strong> December 5, 2026</p>
 <p><strong>Developer:</strong> Prashant Khadka</p>
 <p><strong>Contact:</strong> prashantkhadkapass@gmail.com</p>
+
 <h2>1. Introduction</h2>
-<p>Lockin: App Blocker ("Lockin", "the app", "we") helps you stay focused by blocking distracting apps during timed focus sessions. This Privacy Policy explains what information the app uses, how it is used, and the choices you have. It applies to the Android and Windows versions of the app.</p>
-<p>The short version: <strong>Lockin works entirely on your device. We do not collect your personal data, we do not run any servers that receive your data, and we do not sell or share information with anyone.</strong></p>
-<h2>2. Information we do not collect</h2>
-<p>Lockin does not collect, transmit or store on any external server:</p>
+
+<p>
+FocusLock: App Blocker ("FocusLock", "the app", "we") helps you stay focused by
+blocking distracting apps during timed focus sessions. This Privacy Policy
+explains what information the app uses, how it is used, and the choices you
+have. It applies to the Android and Windows versions of the app.
+</p>
+
+<p>
+The short version:
+<strong>
+FocusLock works entirely on your device. We do not collect your personal data,
+we do not run any servers that receive your data, and we do not sell or share
+information with anyone.
+</strong>
+</p>
+
+<h2>2. Information We Do Not Collect</h2>
+
+<p>
+FocusLock does not collect, transmit, or store on any external server:
+</p>
+
 <ul>
-<li>your name, email address, phone number or account details (the app has no accounts or sign-in);</li>
-<li>your location;</li>
-<li>your contacts, messages, call history, photos or files;</li>
-<li>the content of your screen or anything you type;</li>
-<li>advertising identifiers, analytics data or crash reports.</li>
+  <li>Your name, email address, phone number, or account details (the app has no accounts or sign-in).</li>
+  <li>Your location.</li>
+  <li>Your contacts, messages, call history, photos, or files.</li>
+  <li>The content of your screen or anything you type.</li>
+  <li>Advertising identifiers, analytics data, or crash reports.</li>
 </ul>
-<p>The app contains no advertising, no third-party analytics and no tracking tools.</p>
-<h2>3. Information stored on your device</h2>
-<p>To work, Lockin saves your settings locally on your device, using the app's private storage. This includes:</p>
+
+<p>
+The app contains no advertising, no third-party analytics, and no tracking tools.
+</p>
+
+<h2>3. Information Stored on Your Device</h2>
+
+<p>
+To work, FocusLock saves your settings locally on your device using the app's
+private storage. This includes:
+</p>
+
 <ul>
-<li>the list of apps you chose to block or allow (app names and identifiers);</li>
-<li>your session settings, such as timer length, Block or Allow-only mode, Strict Mode and the phone/message allowances;</li>
-<li>the start and end time of your current focus session.</li>
+  <li>The list of apps you choose to block or allow (app names and identifiers).</li>
+  <li>Your session settings, such as timer length, Block Mode, Allow-only Mode, Strict Mode, and phone/message allowances.</li>
+  <li>The start and end time of your current focus session.</li>
 </ul>
-<p>This information never leaves your device. It is removed when you clear the app's data or uninstall the app.</p>
-<h2>4. Android permissions and how we use them</h2>
+
+<p>
+This information never leaves your device. It is removed when you clear the
+app's data or uninstall the app.
+</p>
+
+<h2>4. Android Permissions and How We Use Them</h2>
+
 <h3>Accessibility Service</h3>
-<p>Lockin uses Android's <strong>Accessibility Service</strong> for one purpose only: to detect which app is currently in the foreground so it can close or cover apps you chose to block during a focus session.</p>
+
+<p>
+FocusLock uses Android's <strong>Accessibility Service</strong> for one purpose
+only: to detect which app is currently in the foreground so it can block,
+close, or cover apps you have chosen to restrict during a focus session.
+</p>
+
 <ul>
-<li>The service only listens for window-change events (which app came to the front).</li>
-<li>It is configured <strong>not</strong> to read the content of your screen (<code>canRetrieveWindowContent</code> is off).</li>
-<li>It does not record, store or transmit what you do in other apps, what you type, or any personal or sensitive data.</li>
-<li>It is used only while you have enabled it in Android Settings, and you can turn it off at any time.</li>
+  <li>The service only listens for window-change events to identify the currently active app.</li>
+  <li>It is configured <strong>not</strong> to read the contents of your screen (<code>canRetrieveWindowContent</code> is disabled).</li>
+  <li>It does not record, store, or transmit what you do inside any application.</li>
+  <li>It does not collect passwords, messages, browsing activity, or personal information.</li>
+  <li>You can disable the Accessibility Service at any time through Android Settings.</li>
 </ul>
-<h3>Installed apps list</h3>
-<p>Lockin looks up the apps installed on your device that have a launcher icon so you can pick which ones to block or allow. The list is used only inside the app, on your device, and is not uploaded anywhere.</p>
+
+<h3>Installed Apps List</h3>
+
+<p>
+FocusLock reads the list of installed applications that have launcher icons so
+you can choose which apps to block or allow. This information is used only on
+your device and is never uploaded or shared.
+</p>
+
 <h3>Notifications</h3>
-<p>Lockin may ask for notification permission to show the running session and remaining time. Notifications are generated on your device.</p>
-<h3>Internet and network state</h3>
-<p>The app declares network permissions as standard for apps of this type, but it does not send your data to any server. The only time the app uses the internet is when you tap the Privacy Policy link, which opens this page in your browser.</p>
-<h2>5. Windows</h2>
-<p>On Windows, Lockin checks which programs are running in order to close the ones you chose to block during a session, and may show a message window saying the program is blocked. This happens locally. No information about your running programs is collected or sent anywhere. If you use the "Browse" feature to add a program, the program's file name and path are saved only on your device.</p>
+
+<p>
+FocusLock may request notification permission to display session status,
+remaining focus time, and session completion alerts. These notifications are
+generated entirely on your device.
+</p>
+
+<h3>Internet and Network Access</h3>
+
+<p>
+The app may declare standard network permissions required by Android systems.
+However, FocusLock does not transmit personal data to any server. Network access
+is only used when opening web links you explicitly select, such as this Privacy
+Policy page.
+</p>
+
+<h2>5. Windows Version</h2>
+
+<p>
+On Windows, FocusLock checks which programs are currently running so it can
+block applications you selected during an active focus session. This process
+occurs entirely on your computer.
+</p>
+
+<p>
+No information about running programs, program usage, or file activity is sent
+to us. If you use the Browse feature to add applications manually, their file
+paths are stored only on your device.
+</p>
+
 <h2>6. Strict Mode</h2>
-<p>Strict Mode is a feature you can turn on yourself to prevent ending a session early. It is enforced locally by the app and does not involve any data being sent to us.</p>
-<h2>7. Sharing of information</h2>
-<p>We do not sell, rent, trade or share any information, because we do not have access to it. Since the app has no third-party SDKs for advertising or analytics, no third party receives data from the app.</p>
-<h2>8. Data retention and your control</h2>
-<p>Your settings stay on your device until you remove them. You can:</p>
+
+<p>
+Strict Mode is an optional feature that prevents a focus session from being
+ended early. Enforcement occurs entirely on your device and does not require
+communication with external servers.
+</p>
+
+<h2>7. Sharing of Information</h2>
+
+<p>
+We do not sell, rent, trade, or share personal information because we do not
+collect it.
+</p>
+
+<p>
+FocusLock contains no advertising SDKs, analytics SDKs, or third-party trackers.
+As a result, no third party receives your personal information from the app.
+</p>
+
+<h2>8. Data Retention and Your Control</h2>
+
+<p>
+Your settings remain on your device until you remove them. You may:
+</p>
+
 <ul>
-<li>edit or delete your blocked/allowed lists inside the app;</li>
-<li>clear the app's storage in your device settings;</li>
-<li>turn off the Accessibility Service in Android Settings;</li>
-<li>uninstall the app to remove all of its data.</li>
+  <li>Edit or delete blocked and allowed app lists from within the app.</li>
+  <li>Clear the app's storage through your device settings.</li>
+  <li>Disable the Accessibility Service in Android Settings.</li>
+  <li>Uninstall the app to remove all locally stored app data.</li>
 </ul>
-<h2>9. Children's privacy</h2>
-<p>Lockin does not knowingly collect personal information from anyone, including children under 13. The app does not require any personal information to be used.</p>
+
+<h2>9. Children's Privacy</h2>
+
+<p>
+FocusLock does not knowingly collect personal information from children under
+the age of 13 or from any other users. The app can be used without providing
+personal information.
+</p>
+
 <h2>10. Security</h2>
-<p>Because your data stays on your device, its protection depends on your device's own security (screen lock, OS updates). We do not transmit it, which removes the risk of it being intercepted or leaked from our side.</p>
-<h2>11. Changes to this policy</h2>
-<p>We may update this Privacy Policy from time to time, for example if the app gains new features. The latest version will always be available at the link inside the app, and the effective date above will change. Continued use of the app after an update means you accept the revised policy.</p>
-<h2>12. Contact us</h2>
-<p>If you have questions about this Privacy Policy or how Lockin handles information, contact PK LAB at <strong>prashantkhadkapass@gmail.com</strong>.</p>
-</main></body>
+
+<p>
+Because your information remains on your device, protection of that information
+depends primarily on your device's own security features, such as lock screens,
+passwords, and operating-system updates.
+</p>
+
+<p>
+Since we do not collect or transmit your information, there is no risk of your
+data being exposed through our servers.
+</p>
+
+<h2>11. Changes to This Privacy Policy</h2>
+
+<p>
+We may update this Privacy Policy from time to time to reflect new features,
+legal requirements, or improvements to the app.
+</p>
+
+<p>
+The latest version will always be available through the Privacy Policy link
+provided within the app. The effective date at the top of this page will be
+updated whenever changes are made.
+</p>
+
+<p>
+Your continued use of the app after changes become effective constitutes
+acceptance of the revised Privacy Policy.
+</p>
+
+<h2>12. Contact Us</h2>
+
+<p>
+If you have any questions regarding this Privacy Policy or how FocusLock handles
+information, please contact:
+</p>
+
+<p>
+<strong>PK LAB</strong><br>
+Email: <strong>prashantkhadkapass@gmail.com</strong>
+</p>
+
+</main>
+
+</body>
 </html>

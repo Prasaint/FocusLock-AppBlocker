@@ -3,330 +3,328 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FocusLock: App Blocker – Privacy Policy</title>
+<title>FocusLock - Privacy Policy</title>
 
 <style>
-:root {
-  --bg: #fff;
-  --text: #0f172a;
-  --sub: #5b6b86;
-  --primary: #2563eb;
-  --code: #eff6ff;
-  color-scheme: light dark;
+:root{
+  --bg:#ffffff;
+  --card:#ffffff;
+  --text:#0f172a;
+  --sub:#64748b;
+  --primary:#2563eb;
+  --border:#e2e8f0;
+  color-scheme:light dark;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0b1220;
-    --text: #e5e9f2;
-    --sub: #9aa8c2;
-    --primary: #6ea0ff;
-    --code: #16233d;
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f172a;
+    --card:#111827;
+    --text:#f8fafc;
+    --sub:#94a3b8;
+    --primary:#60a5fa;
+    --border:#334155;
   }
 }
 
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+*{
+  box-sizing:border-box;
 }
 
-main {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 32px 20px 64px;
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:"Segoe UI",system-ui,sans-serif;
+  line-height:1.7;
 }
 
-h1 {
-  font-size: 1.9rem;
-  line-height: 1.25;
+.container{
+  max-width:850px;
+  margin:0 auto;
+  padding:40px 20px 80px;
 }
 
-h2 {
-  font-size: 1.25rem;
-  margin-top: 2rem;
+h1{
+  margin-top:0;
+  font-size:2.2rem;
 }
 
-h3 {
-  font-size: 1.05rem;
-  margin-top: 1.4rem;
-  color: var(--primary);
+h2{
+  margin-top:2.5rem;
+  border-bottom:1px solid var(--border);
+  padding-bottom:.5rem;
 }
 
-p,
-li {
-  color: var(--text);
+p{
+  margin:.8rem 0;
 }
 
-p {
-  margin: .7rem 0;
+ul{
+  padding-left:1.5rem;
 }
 
-li {
-  margin: .3rem 0;
+li{
+  margin:.45rem 0;
 }
 
-code {
-  background: var(--code);
-  padding: 1px 6px;
-  border-radius: 6px;
-  font-size: .9em;
+.meta{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:16px;
+  margin:20px 0;
 }
 
-.top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 18px 20px 0;
+strong{
+  color:var(--primary);
 }
 
-.top a {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-weight: 700;
-  text-decoration: none;
-  color: var(--text);
-}
-
-.top a.back {
-  font-weight: 600;
-  font-size: .95rem;
-  color: var(--primary);
+.footer{
+  margin-top:40px;
+  padding-top:20px;
+  border-top:1px solid var(--border);
+  color:var(--sub);
 }
 </style>
 </head>
 
 <body>
 
-<div class="top">
-  <a href="./">
-    <svg viewBox="0 0 456 456" width="30" height="30" aria-hidden="true">
-      <rect width="456" height="456" rx="104" fill="#2563eb"/>
-      <g transform="translate(228 232) scale(.78) translate(-228 -228)">
-        <path d="M228 96l96 36v68c0 62-41 112-96 136-55-24-96-74-96-136v-68z" fill="#fff"/>
-        <path d="M190 214l28 28 52-56"
-              fill="none"
-              stroke="#2563eb"
-              stroke-width="22"
-              stroke-linecap="round"
-              stroke-linejoin="round"/>
-      </g>
-    </svg>
-    FocusLock
-  </a>
+<div class="container">
 
-  <a class="back" href="./">← Back to home</a>
+<h1>FocusLock - Privacy Policy</h1>
+
+<div class="meta">
+<p><strong>Effective Date:</strong> December 11, 2026</p>
+<p><strong>Developer:</strong> PK LAB</p>
+<p><strong>Contact:</strong> prashantkhadkapass@gmail.com</p>
 </div>
 
-<main>
-
-<h1>FocusLock: App Blocker – Privacy Policy</h1>
-
-<p><strong>Package name:</strong> com.pklabs.focuslock</p>
-<p><strong>Effective date:</strong> December 5, 2026</p>
-<p><strong>Developer:</strong> Prashant Khadka</p>
-<p><strong>Contact:</strong> prashantkhadkapass@gmail.com</p>
-
-<h2>1. Introduction</h2>
+<h2>Introduction</h2>
 
 <p>
-FocusLock: App Blocker ("FocusLock", "the app", "we") helps you stay focused by
-blocking distracting apps during timed focus sessions. This Privacy Policy
-explains what information the app uses, how it is used, and the choices you
-have. It applies to the Android and Windows versions of the app.
+FocusLock: App Blocker ("FocusLock", "the app", "we") helps users stay focused by
+blocking distracting applications during timed focus sessions.
 </p>
 
 <p>
-The short version:
+This Privacy Policy explains what information FocusLock uses, how that information
+is handled, and your choices regarding the app.
+</p>
+
+<p>
 <strong>
-FocusLock works entirely on your device. We do not collect your personal data,
-we do not run any servers that receive your data, and we do not sell or share
-information with anyone.
+This policy applies to all versions of FocusLock, including Android and Windows.
+FocusLock operates primarily on your device. We do not collect, sell, rent, or
+share personal information.
 </strong>
 </p>
 
-<h2>2. Information We Do Not Collect</h2>
+<h2>Information We Do Not Collect</h2>
 
 <p>
-FocusLock does not collect, transmit, or store on any external server:
+FocusLock does not collect, transmit, or store on external servers:
 </p>
 
 <ul>
-  <li>Your name, email address, phone number, or account details (the app has no accounts or sign-in).</li>
-  <li>Your location.</li>
-  <li>Your contacts, messages, call history, photos, or files.</li>
-  <li>The content of your screen or anything you type.</li>
-  <li>Advertising identifiers, analytics data, or crash reports.</li>
+<li>Names, email addresses, or account information</li>
+<li>Location information</li>
+<li>Contacts, messages, call history, photos, or documents</li>
+<li>Screen contents or user-generated content</li>
+<li>Advertising identifiers</li>
+<li>Analytics data</li>
+<li>Usage tracking data</li>
+<li>Personal files</li>
+<li>Crash reports</li>
 </ul>
 
 <p>
-The app contains no advertising, no third-party analytics, and no tracking tools.
+FocusLock contains no advertising networks, analytics services, or tracking technologies.
 </p>
 
-<h2>3. Information Stored on Your Device</h2>
+<h2>Information Stored Locally on Your Device</h2>
 
 <p>
-To work, FocusLock saves your settings locally on your device using the app's
-private storage. This includes:
+To provide its functionality, FocusLock stores certain information locally on your device,
+including:
 </p>
 
 <ul>
-  <li>The list of apps you choose to block or allow (app names and identifiers).</li>
-  <li>Your session settings, such as timer length, Block Mode, Allow-only Mode, Strict Mode, and phone/message allowances.</li>
-  <li>The start and end time of your current focus session.</li>
+<li>Blocked and allowed app lists</li>
+<li>Focus session settings</li>
+<li>Timer preferences</li>
+<li>Strict Mode preferences</li>
+<li>Current focus session information</li>
 </ul>
 
 <p>
-This information never leaves your device. It is removed when you clear the
-app's data or uninstall the app.
+This information remains on your device and is never transmitted to us.
 </p>
 
-<h2>4. Android Permissions and How We Use Them</h2>
+<h2>Android Version</h2>
 
 <h3>Accessibility Service</h3>
 
 <p>
-FocusLock uses Android's <strong>Accessibility Service</strong> for one purpose
-only: to detect which app is currently in the foreground so it can block,
-close, or cover apps you have chosen to restrict during a focus session.
+On Android, FocusLock may use the Accessibility Service exclusively to identify the
+currently active application and enforce focus sessions.
+</p>
+
+<p>
+The Accessibility Service is used only to:
 </p>
 
 <ul>
-  <li>The service only listens for window-change events to identify the currently active app.</li>
-  <li>It is configured <strong>not</strong> to read the contents of your screen (<code>canRetrieveWindowContent</code> is disabled).</li>
-  <li>It does not record, store, or transmit what you do inside any application.</li>
-  <li>It does not collect passwords, messages, browsing activity, or personal information.</li>
-  <li>You can disable the Accessibility Service at any time through Android Settings.</li>
+<li>Detect when a blocked application becomes active</li>
+<li>Enforce app-blocking rules selected by the user</li>
+<li>Display focus-session controls</li>
 </ul>
 
-<h3>Installed Apps List</h3>
+<p>
+FocusLock does not use Accessibility Services to:
+</p>
+
+<ul>
+<li>Read messages</li>
+<li>Capture passwords</li>
+<li>Monitor keystrokes</li>
+<li>Record screen contents</li>
+<li>Collect personal information</li>
+</ul>
 
 <p>
-FocusLock reads the list of installed applications that have launcher icons so
-you can choose which apps to block or allow. This information is used only on
-your device and is never uploaded or shared.
+The Accessibility Service can be disabled at any time through Android Settings.
+</p>
+
+<h3>Installed Applications</h3>
+
+<p>
+FocusLock may access the list of installed applications so users can choose which
+applications to block or allow. This information remains on the device and is never shared.
 </p>
 
 <h3>Notifications</h3>
 
 <p>
-FocusLock may request notification permission to display session status,
-remaining focus time, and session completion alerts. These notifications are
-generated entirely on your device.
+FocusLock may display notifications related to focus sessions, countdown timers,
+and session completion events.
 </p>
 
-<h3>Internet and Network Access</h3>
+<h2>Windows Version</h2>
+
+<h3>Running Application Detection</h3>
 
 <p>
-The app may declare standard network permissions required by Android systems.
-However, FocusLock does not transmit personal data to any server. Network access
-is only used when opening web links you explicitly select, such as this Privacy
-Policy page.
-</p>
-
-<h2>5. Windows Version</h2>
-
-<p>
-On Windows, FocusLock checks which programs are currently running so it can
-block applications you selected during an active focus session. This process
-occurs entirely on your computer.
+On Windows, FocusLock uses standard Windows process information to identify running
+applications and enforce focus sessions.
 </p>
 
 <p>
-No information about running programs, program usage, or file activity is sent
-to us. If you use the Browse feature to add applications manually, their file
-paths are stored only on your device.
-</p>
-
-<h2>6. Strict Mode</h2>
-
-<p>
-Strict Mode is an optional feature that prevents a focus session from being
-ended early. Enforcement occurs entirely on your device and does not require
-communication with external servers.
-</p>
-
-<h2>7. Sharing of Information</h2>
-
-<p>
-We do not sell, rent, trade, or share personal information because we do not
-collect it.
-</p>
-
-<p>
-FocusLock contains no advertising SDKs, analytics SDKs, or third-party trackers.
-As a result, no third party receives your personal information from the app.
-</p>
-
-<h2>8. Data Retention and Your Control</h2>
-
-<p>
-Your settings remain on your device until you remove them. You may:
+This functionality allows the app to:
 </p>
 
 <ul>
-  <li>Edit or delete blocked and allowed app lists from within the app.</li>
-  <li>Clear the app's storage through your device settings.</li>
-  <li>Disable the Accessibility Service in Android Settings.</li>
-  <li>Uninstall the app to remove all locally stored app data.</li>
+<li>Display running applications for selection</li>
+<li>Detect blocked applications during active focus sessions</li>
+<li>Close applications explicitly selected by the user</li>
 </ul>
 
-<h2>9. Children's Privacy</h2>
-
 <p>
-FocusLock does not knowingly collect personal information from children under
-the age of 13 or from any other users. The app can be used without providing
-personal information.
+FocusLock does not:
 </p>
 
-<h2>10. Security</h2>
+<ul>
+<li>Read file contents</li>
+<li>Access personal documents</li>
+<li>Record screen activity</li>
+<li>Monitor keystrokes</li>
+<li>Capture screenshots</li>
+<li>Access messages or communications</li>
+</ul>
+
+<h3>Full Trust Capability</h3>
 
 <p>
-Because your information remains on your device, protection of that information
-depends primarily on your device's own security features, such as lock screens,
-passwords, and operating-system updates.
-</p>
-
-<p>
-Since we do not collect or transmit your information, there is no risk of your
-data being exposed through our servers.
-</p>
-
-<h2>11. Changes to This Privacy Policy</h2>
-
-<p>
-We may update this Privacy Policy from time to time to reflect new features,
-legal requirements, or improvements to the app.
+The Windows version uses the <strong>runFullTrust</strong> capability because
+app-blocking functionality requires access to desktop process information that
+is not available through standard app-container APIs.
 </p>
 
 <p>
-The latest version will always be available through the Privacy Policy link
-provided within the app. The effective date at the top of this page will be
-updated whenever changes are made.
+This capability is used only to:
+</p>
+
+<ul>
+<li>Enumerate running desktop applications</li>
+<li>Detect blocked applications</li>
+<li>Close applications selected by the user</li>
+</ul>
+
+<p>
+No information obtained through this capability is transmitted outside the device.
+</p>
+
+<h2>Data Sharing</h2>
+
+<p>
+We do not sell, rent, trade, or share personal information.
 </p>
 
 <p>
-Your continued use of the app after changes become effective constitutes
-acceptance of the revised Privacy Policy.
+Because FocusLock does not collect personal information, there is no personal
+information to share.
 </p>
 
-<h2>12. Contact Us</h2>
+<h2>Data Retention</h2>
 
 <p>
-If you have any questions regarding this Privacy Policy or how FocusLock handles
-information, please contact:
+Settings and focus-session information remain on your device until:
 </p>
+
+<ul>
+<li>You remove them within the app</li>
+<li>You clear app data</li>
+<li>You uninstall the app</li>
+</ul>
+
+<h2>Children's Privacy</h2>
+
+<p>
+FocusLock does not knowingly collect personal information from children or any other users.
+</p>
+
+<h2>Security</h2>
+
+<p>
+FocusLock stores data locally on your device. The security of that information
+depends on the protections provided by your operating system and device.
+</p>
+
+<p>
+Because FocusLock does not transmit personal information to external servers,
+there is no personal-data storage on our systems.
+</p>
+
+<h2>Changes to This Privacy Policy</h2>
+
+<p>
+We may update this Privacy Policy from time to time. Any updates will be posted
+on this page with a revised effective date.
+</p>
+
+<h2>Contact Us</h2>
 
 <p>
 <strong>PK LAB</strong><br>
 Email: <strong>prashantkhadkapass@gmail.com</strong>
 </p>
 
-</main>
+<div class="footer">
+© 2026 PK LAB • FocusLock
+</div>
+
+</div>
 
 </body>
 </html>
